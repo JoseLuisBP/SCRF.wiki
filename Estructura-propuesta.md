@@ -1,3 +1,4 @@
+```bash
 proyecto/
 ├── docker-compose.yml
 ├── .env.example
